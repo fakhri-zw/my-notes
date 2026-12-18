@@ -6,11 +6,11 @@ Menghubungkan repositori catatan di VPS dengan GitHub untuk backup otomatis dan 
 ## 1. Setup SSH Key (Identitas ke GitHub)
 Jika belum ada kunci SSH:
 ```bash
-ssh-keygen -t ed25519 -C "hermes-agent-sync" -N "" -f ~/.ssh/id_ed25519
-cat ~/.ssh/id_ed25519.pub
+ssh-keygen -t <key_type> -C "your-comment" -N "" -f ~/.ssh/your_key_name
+cat ~/.ssh/your_key_name.pub
 ```
 - Copy output tersebut, buka [GitHub Settings SSH](https://github.com/settings/ssh/new), dan **Add SSH Key**.
-- Jika perlu menentukan nama file kunci yang berbeda (misalnya untuk membedakan dengan kunci lain), gunakan: `~/.ssh/your_custom_key_name`.
+- Ganti `<key_type>` dengan algoritma yang diinginkan (misal: `ed25519`, `rsa`), dan `your_key_name` dengan nama file yang Anda inginkan.
 
 ## 2. Test Koneksi
 Pastikan koneksi sukses tanpa password:
