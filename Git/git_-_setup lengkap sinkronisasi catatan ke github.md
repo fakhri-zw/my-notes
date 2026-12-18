@@ -23,7 +23,7 @@ ssh -T git@github.com
 cd /home/opc/fakhrizw-notes
 git init
 git config user.name "Fakhri"
-git config user.email "fakhrizw@gmail.com"
+git config user.email "your-email@example.com"
 git remote add origin git@github.com:fakhri-zw/my-notes.git
 ```
 
