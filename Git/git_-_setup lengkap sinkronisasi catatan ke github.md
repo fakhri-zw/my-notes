@@ -10,6 +10,7 @@ ssh-keygen -t ed25519 -C "hermes-agent-sync" -N "" -f ~/.ssh/id_ed25519
 cat ~/.ssh/id_ed25519.pub
 ```
 - Copy output tersebut, buka [GitHub Settings SSH](https://github.com/settings/ssh/new), dan **Add SSH Key**.
+- Jika perlu menentukan nama file kunci yang berbeda (misalnya untuk membedakan dengan kunci lain), gunakan: `~/.ssh/your_custom_key_name`.
 
 ## 2. Test Koneksi
 Pastikan koneksi sukses tanpa password:
