@@ -1,0 +1,13 @@
+# Credentials
+.env
+*.env
+*.password
+*.wallet
+*.sso
+*.p12
+*.jks
+
+# Logs & Temporary files
+*.log
+tmp/
+temp/
