@@ -7,9 +7,15 @@
 ## Langkah-langkah
 
 ### 1. Cek Status Redo Log
-Jalankan query untuk melihat group dan status:
+Jalankan query ini di SQL*Plus (sudah di-*format* agar rapi di CLI):
 ```sql
-SELECT group#, status, size_mb, archived FROM v$log;
+SET LINES 200
+SET PAGES 1000
+COL group# FORMAT 99
+COL status FORMAT A10
+COL size_mb FORMAT 9999
+COL archived FORMAT A10
+SELECT group#, status, bytes/1024/1024 AS size_mb, archived FROM v$log;
 ```
 
 ### 2. Tambahkan Group Baru dengan Ukuran Baru
